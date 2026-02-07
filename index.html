@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buscador de Recetas | Gourmet Go</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Encabezado principal y buscador -->
+    <header class="hero">
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <p class="eyebrow">Gourmet Go</p>
+            <h1 class="display-4 hero-title">Buscador de Recetas</h1>
+            <p class="lead hero-subtitle">
+              Explora ideas frescas para cocinar en minutos. Encuentra platos por
+              ingrediente, temporada o antojo.
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <form
+              id="searchForm"
+              class="search-panel p-4"
+              aria-label="Buscador de recetas"
+            >
+              <label for="recipeSearch" class="form-label">Buscar recetas</label>
+              <input
+                id="recipeSearch"
+                type="text"
+                name="q"
+                class="form-control form-control-lg"
+                placeholder="Busca por ingrediente..."
+              />
+              <button type="submit" class="btn btn-accent btn-lg w-100 mt-3">
+                Buscar
+              </button>
+              <div class="d-flex gap-2 flex-wrap mt-3">
+                <button
+                  type="button"
+                  class="badge rounded-pill text-bg-light badge-action"
+                  data-keyword="pasta"
+                >
+                  Pasta
+                </button>
+                <button
+                  type="button"
+                  class="badge rounded-pill text-bg-light badge-action"
+                  data-keyword="ensalada"
+                >
+                  Ensaladas
+                </button>
+                <button
+                  type="button"
+                  class="badge rounded-pill text-bg-light badge-action"
+                  data-keyword="postre"
+                >
+                  Postres
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Resultados -->
+    <main class="container py-5">
+      <section aria-labelledby="resultsTitle">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
+          <div>
+            <p class="section-kicker mb-1">Resultados</p>
+            <h2 id="resultsTitle" class="section-title">Recetas destacadas</h2>
+            <p class="mb-0 text-muted">6 recetas sugeridas</p>
+          </div>
+        </div>
+
+        <div id="resultsGrid" class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Ensalada mediterranea"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Ensalada mediterranea</h5>
+                <p class="card-text">Quinoa, hummus y vegetales grillados.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1528712306091-ed0763094c98?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Pasta al pomodoro"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Pasta al pomodoro</h5>
+                <p class="card-text">Clasica, aromatica y lista en minutos.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Pollo al limon"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Pollo al limon</h5>
+                <p class="card-text">Dorado, jugoso y con hierbas frescas.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Mousse de frutos rojos"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Mousse de frutos rojos</h5>
+                <p class="card-text">Postre aireado con toques citricos.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Sopa cremosa"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Sopa cremosa</h5>
+                <p class="card-text">Calabaza, especias y semillas tostadas.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card recipe-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Smoothie tropical"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Smoothie tropical</h5>
+                <p class="card-text">Mango, pina y semillas de chia.</p>
+                <a href="#" class="btn btn-primary">Ver receta</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer class="footer">
+      <div class="container py-4">
+        <p class="mb-0">Prototype Sprint 1 · Gourmet Go</p>
+      </div>
+    </footer>
+
+    <!-- Modal de detalle de receta -->
+    <div
+      class="modal fade recipe-modal"
+      id="recipeModal"
+      tabindex="-1"
+      aria-labelledby="recipeModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="recipeModalLabel">Receta</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img
+              id="recipeModalImage"
+              class="recipe-modal-image"
+              alt=""
+            />
+            <h6 class="modal-section-title mt-3">Descripcion</h6>
+            <p id="recipeModalDescription" class="mb-3"></p>
+            <h6 class="modal-section-title">Preparacion</h6>
+            <p id="recipeModalPreparation" class="mb-4"></p>
+            <h6 class="modal-section-title">Ingredientes</h6>
+            <ul
+              id="recipeModalIngredients"
+              class="ingredients-grid list-unstyled"
+            ></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
